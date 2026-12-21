@@ -1,0 +1,6 @@
+Model,CV Precision,CV Recall,CV F1,CV F1 std
+Random Forest,0.6569,0.3562,0.4599,0.0421
+Decision Tree,0.1766,0.5719,0.2645,0.0676
+Linear SVM,0.0607,0.6562,0.1112,0.0099
+Logistic Regression,0.0596,0.6375,0.1091,0.0097
+Gaussian Naive Bayes,0.1711,0.0531,0.0796,0.0388

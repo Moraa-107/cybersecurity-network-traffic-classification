@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1
+Random Forest,0.967,0.675,0.3375,0.45
+Decision Tree,0.8875,0.1531,0.4,0.2215
+Logistic Regression,0.5555,0.055,0.625,0.1011
+Linear SVM,0.5515,0.0545,0.625,0.1003
+Gaussian Naive Bayes,0.947,0.0938,0.0375,0.0536

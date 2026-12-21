@@ -75,5 +75,9 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Joblib · 
 *(The exact Colab history is available in the original notebook's Revision History.)*
 
 ## Authors
-- [Your name] – [GitHub profile]
-- [Teammate names, if any]
+- Omar Khaled
+- Shams Eldeen Mohamed
+- Jana Mohamed
+- Mariam Nasr
+- Karema Abdelaziz
+- Jomana Ahmed
